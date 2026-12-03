@@ -1,0 +1,91 @@
+.wrap {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+}
+
+.table th {
+  position: sticky;
+  top: 0;
+  background-color: var(--bg-page);
+  border-bottom: 1px solid var(--border);
+  padding: 0 var(--space-4);
+  height: 40px;
+  text-align: left;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-semibold);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 0 var(--space-4);
+  height: 44px;
+  border-bottom: 1px solid var(--border);
+  font-size: var(--text-sm);
+  color: var(--text-primary);
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background-color: var(--bg-hover);
+}
+
+.stickyCol {
+  position: sticky;
+  left: 0;
+  background-color: var(--bg-surface);
+  z-index: 1;
+}
+
+.table th.stickyCol {
+  background-color: var(--bg-page);
+  z-index: 2;
+}
+
+.table tbody tr:hover .stickyCol {
+  background-color: var(--bg-hover);
+}
+
+.liveHighlight td,
+.liveHighlight .stickyCol {
+  animation: rowHighlight 2s var(--ease);
+}
+
+@keyframes rowHighlight {
+  0% {
+    background-color: var(--brand-50);
+  }
+  100% {
+    background-color: var(--bg-surface);
+  }
+}
+
+.numeric {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: var(--text-xs);
+}
+
+.actionsCell {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-2);
+}

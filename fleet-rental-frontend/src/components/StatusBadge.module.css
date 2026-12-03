@@ -1,0 +1,71 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 24px;
+  padding: 0 var(--space-2);
+  border-radius: var(--radius-control);
+  border: 1px solid transparent;
+  font-size: var(--text-xs);
+  font-weight: var(--weight-medium);
+  line-height: 1;
+  white-space: nowrap;
+  transition: background-color var(--duration-ui) var(--ease);
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.green {
+  background-color: var(--status-green-bg);
+  border-color: var(--status-green-border);
+  color: var(--status-green-text);
+}
+.green .dot {
+  background-color: var(--status-green-dot);
+}
+
+.amber {
+  background-color: var(--status-amber-bg);
+  border-color: var(--status-amber-border);
+  color: var(--status-amber-text);
+}
+.amber .dot {
+  background-color: var(--status-amber-dot);
+}
+
+.red {
+  background-color: var(--status-red-bg);
+  border-color: var(--status-red-border);
+  color: var(--status-red-text);
+}
+.red .dot {
+  background-color: var(--status-red-dot);
+}
+
+.grey {
+  background-color: var(--status-grey-bg);
+  border-color: var(--status-grey-border);
+  color: var(--status-grey-text);
+}
+.grey .dot {
+  background-color: var(--status-grey-dot);
+}
+
+.highlight {
+  animation: badgePulse 2s var(--ease);
+}
+
+@keyframes badgePulse {
+  0% {
+    background-color: var(--brand-100);
+    border-color: var(--brand-200);
+  }
+  100% {
+    background-color: inherit;
+  }
+}

@@ -1,0 +1,17 @@
+.clearBtn {
+  pointer-events: auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-muted);
+}
+
+.clearBtn:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}

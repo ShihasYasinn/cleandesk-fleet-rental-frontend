@@ -1,0 +1,137 @@
+.viewport {
+  position: fixed;
+  right: var(--space-6);
+  bottom: var(--space-6);
+  z-index: var(--z-toast);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  width: 360px;
+  max-width: calc(100vw - 32px);
+  pointer-events: none;
+}
+
+.toast {
+  position: relative;
+  overflow: hidden;
+  pointer-events: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-control);
+  box-shadow: var(--shadow-overlay);
+  padding: var(--space-3) var(--space-3) 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+  animation: toastEnter var(--duration-ui) var(--ease);
+}
+
+.icon {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.success .icon {
+  color: var(--status-green-dot);
+}
+
+.error .icon {
+  color: var(--status-red-dot);
+}
+
+.warning .icon {
+  color: var(--status-amber-dot);
+}
+
+.info .icon {
+  color: var(--brand-600);
+}
+
+.body {
+  flex: 1;
+  min-width: 0;
+}
+
+.title {
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  line-height: 1.35;
+}
+
+.message {
+  margin-top: 2px;
+  font-size: var(--text-xs);
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.closeBtn {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.closeBtn:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.progressTrack {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--bg-subtle);
+}
+
+.progressBar {
+  height: 100%;
+  transform-origin: left center;
+}
+
+.success .progressBar {
+  background-color: var(--status-green-dot);
+}
+
+.error .progressBar {
+  background-color: var(--status-red-dot);
+}
+
+.warning .progressBar {
+  background-color: var(--status-amber-dot);
+}
+
+.info .progressBar {
+  background-color: var(--brand-600);
+}
+
+@keyframes toastEnter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 768px) {
+  .viewport {
+    top: var(--space-4);
+    right: var(--space-4);
+    left: var(--space-4);
+    bottom: auto;
+    width: auto;
+    max-width: none;
+  }
+}
