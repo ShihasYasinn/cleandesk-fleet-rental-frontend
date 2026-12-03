@@ -1,0 +1,97 @@
+:root {
+  /* Brand: Deep Petrol Teal (#0F4C5C) — 5-step tint scale */
+  --brand-50: #eef5f7;
+  --brand-100: #d5e6ea;
+  --brand-200: #a8cdd5;
+  --brand-600: #0f4c5c;
+  --brand-800: #09323d;
+
+  /* Neutrals: Warm Greys */
+  --bg-page: #f6f5f2;
+  --bg-surface: #ffffff;
+  --bg-subtle: #efede8;
+  --bg-hover: #f2f0eb;
+  --border: #e3e0da;
+  --border-strong: #ccc7be;
+  --text-primary: #1e2326;
+  --text-secondary: #485055;
+  --text-muted: #5e666b;
+
+  /* Semantic Status Colours (used strictly for status & validation) */
+  --status-green-bg: #ecf6f0;
+  --status-green-text: #165e3a;
+  --status-green-dot: #1f7a4d;
+  --status-green-border: #c4e2d0;
+
+  --status-amber-bg: #fcf4e6;
+  --status-amber-text: #7d4e0d;
+  --status-amber-dot: #c27b16;
+  --status-amber-border: #efd9b1;
+
+  --status-red-bg: #fceeee;
+  --status-red-text: #8f2222;
+  --status-red-dot: #c23535;
+  --status-red-border: #f0c4c4;
+
+  --status-grey-bg: #f0efec;
+  --status-grey-text: #4b5256;
+  --status-grey-dot: #737b80;
+  --status-grey-border: #dbd8d2;
+
+  /* Typography */
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --text-xs: 12px;
+  --text-sm: 13px;
+  --text-base: 14px;
+  --text-md: 16px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+  --text-2xl: 30px;
+
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+
+  --leading-tight: 1.4;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.6;
+
+  /* Spacing (4px base grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+
+  /* Shape & Elevation */
+  --radius-control: 6px;
+  --radius-card: 6px;
+  --radius-overlay: 10px;
+  --shadow-overlay: 0 8px 24px rgba(30, 35, 38, 0.08), 0 2px 6px rgba(30, 35, 38, 0.04);
+
+  /* Motion */
+  --ease: cubic-bezier(0.2, 0, 0, 1);
+  --duration-fast: 120ms;
+  --duration-ui: 200ms;
+  --duration-overlay: 280ms;
+
+  /* Layout */
+  --sidebar-width: 228px;
+  --sidebar-collapsed-width: 64px;
+  --topbar-height: 56px;
+  --content-max-width: 1280px;
+  --control-height: 40px;
+
+  /* Z-index layers */
+  --z-sticky: 20;
+  --z-sidebar: 30;
+  --z-topbar: 25;
+  --z-drawer: 50;
+  --z-modal: 60;
+  --z-toast: 70;
+  --z-tooltip: 80;
+}

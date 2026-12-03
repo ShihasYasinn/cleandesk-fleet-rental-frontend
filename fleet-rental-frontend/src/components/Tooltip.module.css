@@ -1,0 +1,35 @@
+.container {
+  position: relative;
+  display: inline-flex;
+}
+
+.bubble {
+  position: absolute;
+  bottom: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: var(--z-tooltip);
+  padding: 6px 10px;
+  border-radius: var(--radius-control);
+  background-color: var(--text-primary);
+  color: #ffffff;
+  font-size: var(--text-xs);
+  line-height: 1.35;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity var(--duration-fast) var(--ease);
+}
+
+.container:hover .bubble,
+.container:focus-within .bubble {
+  opacity: 1;
+}
+
+.fullWidth {
+  width: 100%;
+}
+
+.fullWidth > * {
+  width: 100%;
+}

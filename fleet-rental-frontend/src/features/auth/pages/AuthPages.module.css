@@ -1,0 +1,143 @@
+.layout {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: var(--bg-page);
+}
+
+.brandPanel {
+  background-color: var(--brand-600);
+  color: #ffffff;
+  padding: var(--space-12);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: var(--text-lg);
+  font-weight: var(--weight-semibold);
+  letter-spacing: -0.01em;
+}
+
+.mark {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-control);
+  background-color: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--text-sm);
+  font-weight: var(--weight-semibold);
+}
+
+.brandCopy {
+  max-width: 360px;
+}
+
+.brandHeadline {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  line-height: 1.35;
+  color: #ffffff;
+}
+
+.brandMeta {
+  font-size: var(--text-xs);
+  color: var(--brand-100);
+}
+
+.formColumn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-8) var(--space-6);
+}
+
+.formCard {
+  width: 100%;
+  max-width: 400px;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--space-8);
+}
+
+.formHeader {
+  margin-bottom: var(--space-6);
+}
+
+.title {
+  font-size: var(--text-xl);
+  font-weight: var(--weight-semibold);
+  color: var(--text-primary);
+  line-height: 1.3;
+}
+
+.subtitle {
+  margin-top: var(--space-1);
+  font-size: var(--text-sm);
+  color: var(--text-muted);
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.serverError {
+  padding: var(--space-3);
+  border-radius: var(--radius-control);
+  border: 1px solid var(--status-red-border);
+  background-color: var(--status-red-bg);
+  color: var(--status-red-text);
+  font-size: var(--text-sm);
+}
+
+.footerLink {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--border);
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+.footerLink a {
+  font-weight: var(--weight-medium);
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .brandPanel {
+    padding: var(--space-6);
+    gap: var(--space-4);
+  }
+
+  .brandHeadline {
+    font-size: var(--text-lg);
+  }
+
+  .brandMeta {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .formColumn {
+    padding: var(--space-4);
+  }
+
+  .formCard {
+    padding: var(--space-6);
+  }
+}
